@@ -1,0 +1,93 @@
+{
+  "header": {
+    "parceiro": "Netflix",
+    "contrato": "X123123",
+    "repasse_total": 23165524.72
+  },
+  "events": [
+    {
+      "raw_fields": {
+        "report_month": "2026-04",
+        "partner_name": "Telefonica Brazil",
+        "cancel_flag": false,
+        "billing_partner_handle": "4006d9a8-aa04-4196-bbf4-add468c1f49d",
+        "member_cohort": "NEW",
+        "pi_switcher": null,
+        "rejoin_timeframe_months": null,
+        "account_id": "198383181603377230",
+        "country": "BR",
+        "payment_program_type": "Add-on",
+        "bundle_id": "a3cdc5e7-d813-402f-b6aa-625830523e78",
+        "bundle_name": "Vivo Movel Addon",
+        "base_plan": "Standard with ads",
+        "subscribed_plan": "Standard with ads",
+        "event_date": "2026-04-01",
+        "cancel_date": null,
+        "billing_cycle_days": 30,
+        "subscrn_billing_cycle_days": 30,
+        "base_plan_discount_rate": 0.2441,
+        "regra_discount": null,
+        "base_plan_subscrn_fee": 18.59,
+        "discounted_base_plan_subscrn_fee": 14.052181,
+        "upgrade_discount_rate": 0.2441,
+        "upgrade_fee": 0.0,
+        "discounted_upgrade_fee": 0.0,
+        "effective_discount_rate": 0.2441,
+        "subscrn_fee": 18.59,
+        "discounted_subscrn_fee": 14.052181,
+        "retail_amt": 18.59,
+        "billing_amt": 18.59,
+        "discount_amt": 4.537819,
+        "discounted_billing_amt": 14.052181
+      },
+      "processed_data": {
+        "valor_bruto_prorata": 20.9,
+        "valor_liquido": 18.54875,
+        "valor_liquido_arred": 18.55,
+        "valor_repasse": 15.7675
+      }
+    },
+    {
+      "raw_fields": {
+        "report_month": "2026-04",
+        "partner_name": "Telefonica Brazil",
+        "cancel_flag": false,
+        "billing_partner_handle": "4007136d-57ea-4c19-9f54-07aac1730937",
+        "member_cohort": "NEW",
+        "pi_switcher": null,
+        "rejoin_timeframe_months": null,
+        "account_id": "180370718827547817",
+        "country": "BR",
+        "payment_program_type": "Add-on",
+        "bundle_id": "a3cdc5e7-d813-402f-b6aa-625830523e78",
+        "bundle_name": "Vivo Movel Addon",
+        "base_plan": "Standard with ads",
+        "subscribed_plan": "Premium",
+        "event_date": "2026-04-01",
+        "cancel_date": null,
+        "billing_cycle_days": 30,
+        "subscrn_billing_cycle_days": 30,
+        "base_plan_discount_rate": 0.2441,
+        "regra_discount": null,
+        "base_plan_subscrn_fee": 18.59,
+        "discounted_base_plan_subscrn_fee": 14.052181,
+        "upgrade_discount_rate": 0.2441,
+        "upgrade_fee": 34.68,
+        "discounted_upgrade_fee": 26.214612,
+        "effective_discount_rate": 0.2441,
+        "subscrn_fee": 53.27,
+        "discounted_subscrn_fee": 40.266793,
+        "retail_amt": 53.27,
+        "billing_amt": 53.27,
+        "discount_amt": 13.003207,
+        "discounted_billing_amt": 40.266793
+      },
+      "processed_data": {
+        "valor_bruto_prorata": 59.9,
+        "valor_liquido": 53.16125,
+        "valor_liquido_arred": 53.16,
+        "valor_repasse": 45.186
+      }
+    }
+  ]
+}
